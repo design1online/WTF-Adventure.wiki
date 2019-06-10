@@ -1,0 +1,32 @@
+These are things we have planned for WTF Adventure, please feel free to contribute your own WTF-uckery as well.
+
+- Better Tutorial 
+  - Movement (Mouse & Keyboard)
+  - Chat System
+  - Interacting with NPCs
+  - Interacting with Items
+  - Inventory System
+  - Equipping/Unequipping
+  - Crafting
+  - Magic
+  - Stores
+  - Guilds
+  - Parties
+  - Teleporting
+  - Quests
+  - Passive Companions
+  - Active Companions
+- Advertisements/Monetization
+  - Google Ads
+- Private Messages
+  - Player vs Player
+  - Group Chat
+  - Guild Chat
+- Passive Companions - follow you around automatically, can carry your stuff or help you around obstacles/quests
+- Active Companions - the same as passive except they will fight with you in battles and can be KO'd
+- Add Guilds
+- Add Parties - up to 3 players that can go on a quest together
+- Implement trading between players
+- Abilities/Specializations - player can specialize in specific weapons/skills
+- Finalize all bosses
+- More quests and achievements
