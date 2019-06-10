@@ -2,4 +2,4 @@
 
 1. [Installation](https://github.com/design1online/WTF-Adventure/wiki/2.-Installation)
 
-1. [ToDo / RoadMap](https://github.com/design1online/WTF-Adventure/wiki/TODO)
+1. [ToDo / RoadMap](https://github.com/design1online/WTF-Adventure/wiki/3.-ToDo---RoadMap)
